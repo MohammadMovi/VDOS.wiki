@@ -1,6 +1,4 @@
 
-# 📘 VDOS Step 04 – Shell with Command Parsing
-
 ## 📌 Overview
 
 In this step, the VDOS Shell evolves from a keystroke echoer into a primitive **command-line interpreter**, allowing it to recognize typed commands and take action.
